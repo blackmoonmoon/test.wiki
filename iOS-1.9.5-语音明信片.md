@@ -24,11 +24,12 @@
 
 - 旧版发送的明信片，无法在新版本查收
 - 新版本发送的明信片，无法在旧版本查收
-- 但新旧版的消息互通
+- 新旧版的消息互通
 
 
 # 2 声音明信片
 
+## [点击查看设计稿](https://lanhuapp.com/url/lc7sR)  
 ![image](https://user-images.githubusercontent.com/10877041/56453380-70b86680-6374-11e9-8f59-36a0f6423ce7.png)
 
 ## 2.1 声音明信片首页
@@ -118,7 +119,10 @@
 
 ## 2.4 分享到微信/朋友圈/保存
 
+### [点击查看设计稿](https://lanhuapp.com/url/9JPIj )
+
 ![image](https://user-images.githubusercontent.com/10877041/56453439-50d57280-6375-11e9-86ac-d9a5bfe0359e.png)
+
 
 ### 分享到微信——>小程序
 
@@ -142,3 +146,5 @@
 
 ![image](https://user-images.githubusercontent.com/10877041/56453462-81b5a780-6375-11e9-84e8-03e6ea99c890.png)
 
+# 3 埋点
+![image](https://user-images.githubusercontent.com/10877041/56499862-eec66a00-653a-11e9-8209-2ce251fa351b.png)
